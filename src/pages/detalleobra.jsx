@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import api from '../api.js';
 import { obtenerErrores } from '../errores.js';
+import Comentarios from '../components/Comentarios.jsx';
 
 export default function DetalleObra() {
   const { id } = useParams();
@@ -79,10 +80,7 @@ export default function DetalleObra() {
       </form>
       <button onClick={eliminar}>Eliminar obra</button>
 
-      <h2>Comentarios</h2>
-      {obra.comentarios.map((c) => (
-        <p key={c.id}><strong>{c.autor}:</strong> {c.texto}</p>
-      ))}
+      <Comentarios obra={obra} alCambiar={() => setVersion((v) => v + 1)} />
     </>
   );
 }
