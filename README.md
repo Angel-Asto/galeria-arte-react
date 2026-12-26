@@ -1,16 +1,75 @@
-# React + Vite
+# Galería de Arte
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web en React que consume la API REST de Artistas para explorar y administrar obras, artistas, categorías, comentarios y exposiciones.
 
-Currently, two official plugins are available:
+## Integrantes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Angel Astorga Torrejón
+- Kinerett Castillo Bravo
 
-## React Compiler
+## Tecnologías
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React con Vite
+- React Router
+- Axios
+- ESLint
 
-## Expanding the ESLint configuration
+## Requisitos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Node.js (versión LTS)
+- Git
+
+## Instalación
+
+```bash
+git clone https://github.com/Angel-Asto/galeria-arte-react.git
+cd galeria-arte-react
+npm install
+```
+
+## Ejecución
+
+```bash
+npm run dev
+```
+
+Abrir en el navegador la dirección que muestra la terminal, normalmente http://localhost:5173.
+
+Para revisar el código con ESLint:
+
+```bash
+npm run lint
+```
+
+## Funcionalidades
+
+- Galería de obras con filtros por artista y categoría.
+- Detalle, creación (con imagen), edición y eliminación de obras.
+- Comentarios en cada obra.
+- Listado, perfil, creación, edición y eliminación de artistas.
+- Creación de categorías.
+- Listado y creación de exposiciones.
+- Mensajes para errores de validación (400), elementos no encontrados (404) y problemas de red.
+
+## Rutas
+
+| Ruta | Página |
+|---|---|
+| `/` | Galería |
+| `/obras/:id` | Detalle de obra |
+| `/artistas` | Artistas y categorías |
+| `/artistas/:id` | Perfil de artista |
+| `/exposiciones` | Exposiciones |
+
+## API
+
+## Uso de inteligencia artificial
+
+Usamos Claude (Claude Code) en estas partes:
+
+- Generación del código de la conexión con la API, el manejo de errores, los componentes, las páginas y las rutas.
+- Ayuda con los comandos de Git para trabajar en equipo.
+- Redacción de este README.
+
+
+URL base: `https://artistas.pythonanywhere.com/api/`
