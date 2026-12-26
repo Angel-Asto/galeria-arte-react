@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import api from '../api.js';
 import { obtenerErrores } from "../errores.js";
-import FormArtistas from "../components/FormArtista.jsx";
+import FormArtista from "../components/FormArtista.jsx";
 
 
 export default function Artistas(){
@@ -10,7 +10,7 @@ export default function Artistas(){
     const[version,setVersion] = useState(0);
     const [categoria,setCategoria] = useState('');
     const [mensaje,setMensaje] = useState('');
-    const [errores,setErrores] = useEffect ({});
+    const [errores, setErrores] = useState({});
 
 
     useEffect(() => {
