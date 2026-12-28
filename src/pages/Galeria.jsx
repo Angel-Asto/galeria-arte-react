@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import api from '../api.js';
 import { obtenerErrores } from '../errores.js';
-import FormObra from '../components/formObra.jsx';
+import FormObra from '../components/FormObra.jsx';
 
 export default function Galeria() {
   const [obras, setObras] = useState([]);
