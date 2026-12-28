@@ -61,7 +61,6 @@ npm run lint
 | `/artistas/:id` | Perfil de artista |
 | `/exposiciones` | Exposiciones |
 
-## API
 
 ## Uso de inteligencia artificial
 
@@ -71,5 +70,6 @@ Usamos Claude (Claude Code) en estas partes:
 - Ayuda con los comandos de Git para trabajar en equipo.
 - Redacción de este README.
 
+## API
 
 URL base: `https://artistas.pythonanywhere.com/api/`
